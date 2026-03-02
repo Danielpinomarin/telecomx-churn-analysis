@@ -1,2 +1,9 @@
 # Ignorar archivos de sistema de macOS
 .DS_Store
+
+# Ignorar entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc

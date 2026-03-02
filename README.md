@@ -83,6 +83,6 @@ pip install -r requirements.txt
 
 4. Abre el notebook en VSCode o Jupyter y sigue las celdas.
 
-📝 Autora
-Yizney Gallego Valencia
+📝 Autor
+Daniel Esteban Pino Marín 
 Estudiante de Data Science | Proyecto del Challenge Telecom X
